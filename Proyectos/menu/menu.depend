@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1725179149 source:c:\users\julia\documents\libraries\menu.c
+	"menu.h"
+
+1725177512 c:\users\julia\documents\libraries\menu.h
+	<string.h>
+	<stdio.h>
+
+1732348483 source:c:\users\julia\documents\unlam\2024 segundo cuatrimestre\algoritmos y estructuras de datos\yo\proyectos\menu\main.c
+	<stdio.h>
+	<stdlib.h>
+	"../../../../../../Libraries/menu.h"
+

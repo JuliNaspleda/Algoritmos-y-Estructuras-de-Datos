@@ -1,0 +1,22 @@
+# depslib dependency file v1.0
+1731137671 source:c:\users\julia\documents\unlam\2024 segundo cuatrimestre\algoritmos y estructuras de datos\yo\proyectos\6.0(primitivas_arbol)\main.c
+	<stdio.h>
+	<stdlib.h>
+	"../../../../../../Libraries/dinamica/arbol.h"
+	"../../../../../../Libraries/funciones_para_genericos.h"
+
+1731136257 c:\users\julia\documents\libraries\dinamica\arbol.h
+	<stdlib.h>
+
+1731131131 source:c:\users\julia\documents\libraries\funciones_para_genericos.c
+	"funciones_para_genericos.h"
+	<string.h>
+
+1731131073 c:\users\julia\documents\libraries\funciones_para_genericos.h
+	<stdio.h>
+
+1731137623 source:c:\users\julia\documents\libraries\dinamica\arbol.c
+	"arbol.h"
+	<string.h>
+	"../funciones_para_genericos.h"
+

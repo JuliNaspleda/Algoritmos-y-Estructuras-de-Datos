@@ -1,0 +1,21 @@
+# depslib dependency file v1.0
+1725348923 source:c:\users\julia\documents\unlam\2024 segundo cuatrimestre\algoritmos y estructuras de datos\yo\proyectos\parentesis_ok\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"../../../../../../Libraries/estatica/pila.h"
+
+1725079602 c:\users\julia\documents\libraries\estatica\pila.h
+	<stdlib.h>
+	<string.h>
+
+1725348710 source:c:\users\julia\documents\libraries\estatica\pila.c
+	"pila.h"
+
+1725341891 c:\users\julia\documents\libraries\dinamica\pila.h
+	<stdlib.h>
+	<string.h>
+
+1725348711 source:c:\users\julia\documents\libraries\dinamica\pila.c
+	"pila.h"
+

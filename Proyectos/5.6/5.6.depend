@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1728637855 source:c:\users\julia\documents\unlam\2024 segundo cuatrimestre\algoritmos y estructuras de datos\yo\proyectos\5.6\main.c
+	<stdio.h>
+	<stdlib.h>
+	"../../../../../../Libraries/recursividad.h"
+
+1728637827 source:c:\users\julia\documents\libraries\recursividad.c
+	"recursividad.h"
+	<stdio.h>
+
+1728637809 c:\users\julia\documents\libraries\recursividad.h
+

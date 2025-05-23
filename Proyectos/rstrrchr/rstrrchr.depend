@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1724098620 source:c:\users\julia\documents\unlam\2024 segundo cuatrimestre\algoritmos y estructuras de datos\yo\proyectos\rstrrchr\main.c
+	<stdio.h>
+	<stdlib.h>
+

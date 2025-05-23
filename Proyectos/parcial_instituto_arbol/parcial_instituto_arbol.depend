@@ -1,0 +1,22 @@
+# depslib dependency file v1.0
+1731306375 source:c:\users\julia\documents\unlam\2024 segundo cuatrimestre\algoritmos y estructuras de datos\yo\proyectos\parcial_instituto_arbol\lib.c
+	"lib.h"
+	"funciones_para_genericos.h"
+	<string.h>
+
+1731305009 c:\users\julia\documents\unlam\2024 segundo cuatrimestre\algoritmos y estructuras de datos\yo\proyectos\parcial_instituto_arbol\lib.h
+	<stdlib.h>
+	<stdio.h>
+
+1731305846 source:c:\users\julia\documents\unlam\2024 segundo cuatrimestre\algoritmos y estructuras de datos\yo\proyectos\parcial_instituto_arbol\main.c
+	<stdio.h>
+	<stdlib.h>
+	"lib.h"
+	"funciones_para_genericos.h"
+
+1731305463 c:\users\julia\documents\unlam\2024 segundo cuatrimestre\algoritmos y estructuras de datos\yo\proyectos\parcial_instituto_arbol\funciones_para_genericos.h
+
+1731305686 source:c:\users\julia\documents\unlam\2024 segundo cuatrimestre\algoritmos y estructuras de datos\yo\proyectos\parcial_instituto_arbol\funciones_para_genericos.c
+	"funciones_para_genericos.h"
+	<stdio.h>
+

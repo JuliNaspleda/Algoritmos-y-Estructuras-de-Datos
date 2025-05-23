@@ -1,0 +1,77 @@
+# depslib dependency file v1.0
+1731370972 source:c:\users\laboratorios.unlmlab\desktop\yo\entregable_2024_11_11\examen\arbol.c
+	"../include/arbol.h"
+
+1731371500 source:c:\users\laboratorios.unlmlab\desktop\yo\entregable_2024_11_11\examen\cola_dinamica.c
+	"../include/cola_dinamica.h"
+	<stdlib.h>
+	<string.h>
+
+1731374669 source:c:\users\laboratorios.unlmlab\desktop\yo\entregable_2024_11_11\examen\ferreteria.c
+	"../include/arbol.h"
+	"../include/ferreteria.h"
+	"../include/utilitarias.h"
+	"../include/cola_dinamica.h"
+
+1731373922 source:c:\users\laboratorios.unlmlab\desktop\yo\entregable_2024_11_11\examen\main.c
+	<stdio.h>
+	<stdlib.h>
+	<ferreteria.h>
+	<utilitarias.h>
+
+1731366611 c:\users\laboratorios.unlmlab\desktop\yo\entregable_2024_11_11\include\ferreteria.h
+
+1731369217 c:\users\laboratorios.unlmlab\desktop\yo\entregable_2024_11_11\include\utilitarias.h
+	<ferreteria.h>
+	<stdio.h>
+
+1731369191 source:c:\users\laboratorios.unlmlab\desktop\yo\entregable_2024_11_11\examen\utilitarias.c
+	"../include/utilitarias.h"
+	"../include/ferreteria.h"
+
+1656992784 c:\users\laboratorios.unlmlab\desktop\yo\entregable_2024_11_11\include\arbol.h
+	<string.h>
+	<stdlib.h>
+	<stdio.h>
+	<math.h>
+
+1657589325 c:\users\laboratorios.unlmlab\desktop\yo\entregable_2024_11_11\include\cola_dinamica.h
+
+1731379586 source:c:\users\julia\documents\unlam\2024 segundo cuatrimestre\algoritmos y estructuras de datos\yo\parcial_44391303_naspleda_julian\44391303_naspleda_julian\examen\arbol.c
+	"../include/arbol.h"
+
+1731379586 c:\users\julia\documents\unlam\2024 segundo cuatrimestre\algoritmos y estructuras de datos\yo\parcial_44391303_naspleda_julian\44391303_naspleda_julian\include\arbol.h
+	<string.h>
+	<stdlib.h>
+	<stdio.h>
+	<math.h>
+
+1731379586 source:c:\users\julia\documents\unlam\2024 segundo cuatrimestre\algoritmos y estructuras de datos\yo\parcial_44391303_naspleda_julian\44391303_naspleda_julian\examen\cola_dinamica.c
+	"../include/cola_dinamica.h"
+	<stdlib.h>
+	<string.h>
+
+1731379586 c:\users\julia\documents\unlam\2024 segundo cuatrimestre\algoritmos y estructuras de datos\yo\parcial_44391303_naspleda_julian\44391303_naspleda_julian\include\cola_dinamica.h
+
+1731379586 source:c:\users\julia\documents\unlam\2024 segundo cuatrimestre\algoritmos y estructuras de datos\yo\parcial_44391303_naspleda_julian\44391303_naspleda_julian\examen\main.c
+	<stdio.h>
+	<stdlib.h>
+	<ferreteria.h>
+	<utilitarias.h>
+
+1731379586 c:\users\julia\documents\unlam\2024 segundo cuatrimestre\algoritmos y estructuras de datos\yo\parcial_44391303_naspleda_julian\44391303_naspleda_julian\include\ferreteria.h
+
+1731379586 c:\users\julia\documents\unlam\2024 segundo cuatrimestre\algoritmos y estructuras de datos\yo\parcial_44391303_naspleda_julian\44391303_naspleda_julian\include\utilitarias.h
+	<ferreteria.h>
+	<stdio.h>
+
+1731379586 source:c:\users\julia\documents\unlam\2024 segundo cuatrimestre\algoritmos y estructuras de datos\yo\parcial_44391303_naspleda_julian\44391303_naspleda_julian\examen\utilitarias.c
+	"../include/utilitarias.h"
+	"../include/ferreteria.h"
+
+1732787851 source:c:\users\julia\documents\unlam\2024 segundo cuatrimestre\algoritmos y estructuras de datos\yo\parcial_44391303_naspleda_julian\44391303_naspleda_julian\examen\ferreteria.c
+	"../include/arbol.h"
+	"../include/ferreteria.h"
+	"../include/utilitarias.h"
+	"../include/cola_dinamica.h"
+

@@ -1,0 +1,22 @@
+# depslib dependency file v1.0
+1731294451 source:c:\users\julia\documents\unlam\2024 segundo cuatrimestre\algoritmos y estructuras de datos\yo\proyectos\practica_primitivas\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"lib.h"
+	"funciones_para_genericos.h"
+
+1731294421 source:c:\users\julia\documents\unlam\2024 segundo cuatrimestre\algoritmos y estructuras de datos\yo\proyectos\practica_primitivas\lib.c
+	"lib.h"
+	<string.h>
+
+1731294427 c:\users\julia\documents\unlam\2024 segundo cuatrimestre\algoritmos y estructuras de datos\yo\proyectos\practica_primitivas\lib.h
+	<stdlib.h>
+
+1731284190 c:\users\julia\documents\unlam\2024 segundo cuatrimestre\algoritmos y estructuras de datos\yo\proyectos\practica_primitivas\funciones_para_genericos.h
+	<stdlib.h>
+
+1731284133 source:c:\users\julia\documents\unlam\2024 segundo cuatrimestre\algoritmos y estructuras de datos\yo\proyectos\practica_primitivas\funciones_para_genericos.c
+	"funciones_para_genericos.h"
+	<stdio.h>
+

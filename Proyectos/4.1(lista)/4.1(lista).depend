@@ -1,0 +1,21 @@
+# depslib dependency file v1.0
+1731131131 source:c:\users\julia\documents\libraries\funciones_para_genericos.c
+	"funciones_para_genericos.h"
+	<string.h>
+
+1731131073 c:\users\julia\documents\libraries\funciones_para_genericos.h
+	<stdio.h>
+
+1732572215 source:c:\users\julia\documents\libraries\dinamica\lista.c
+	"lista.h"
+
+1728715977 c:\users\julia\documents\libraries\dinamica\lista.h
+	<stdlib.h>
+	<string.h>
+
+1728712962 source:c:\users\julia\documents\unlam\2024 segundo cuatrimestre\algoritmos y estructuras de datos\yo\proyectos\4.1(lista)\main.c
+	<stdio.h>
+	<stdlib.h>
+	"../../../../../../Libraries/dinamica/lista.h"
+	"../../../../../../Libraries/funciones_para_genericos.h"
+

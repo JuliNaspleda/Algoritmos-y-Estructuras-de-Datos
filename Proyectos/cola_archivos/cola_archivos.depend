@@ -1,0 +1,20 @@
+# depslib dependency file v1.0
+1726222513 source:c:\users\julia\documents\libraries\estatica\cola.c
+	"cola.h"
+	<string.h>
+
+1726311429 c:\users\julia\documents\libraries\estatica\cola.h
+	<stdlib.h>
+
+1726312825 source:c:\users\julia\documents\unlam\2024 segundo cuatrimestre\algoritmos y estructuras de datos\yo\proyectos\cola_archivos\main.c
+	<stdio.h>
+	<stdlib.h>
+	"../../../../../../Libraries/estatica/cola.h"
+
+1726271086 source:c:\users\julia\documents\libraries\dinamica\cola.c
+	"cola.h"
+	<string.h>
+
+1726271085 c:\users\julia\documents\libraries\dinamica\cola.h
+	<stdlib.h>
+

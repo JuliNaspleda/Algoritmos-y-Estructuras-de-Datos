@@ -1,0 +1,21 @@
+# depslib dependency file v1.0
+1728345075 source:c:\users\laboratorios.unlmlab\desktop\clase_7-10\main.c
+	<stdio.h>
+	<stdlib.h>
+	"lib.h"
+
+1728345153 c:\users\laboratorios.unlmlab\desktop\clase_7-10\lib.h
+
+1728345157 source:c:\users\laboratorios.unlmlab\desktop\clase_7-10\lib.c
+	<stdio.h>
+
+1728365977 source:c:\users\julia\desktop\clase_7-10\clase_7-10\lib.c
+	<stdio.h>
+
+1728356289 source:c:\users\julia\desktop\clase_7-10\clase_7-10\main.c
+	<stdio.h>
+	<stdlib.h>
+	"lib.h"
+
+1728355771 c:\users\julia\desktop\clase_7-10\clase_7-10\lib.h
+

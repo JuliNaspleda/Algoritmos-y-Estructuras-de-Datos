@@ -1,0 +1,20 @@
+# depslib dependency file v1.0
+1728115187 source:c:\users\julia\documents\unlam\2024 segundo cuatrimestre\algoritmos y estructuras de datos\yo\proyectos\4.8(lista_doble)\main.c
+	<stdio.h>
+	<stdlib.h>
+	"../../../../../../Libraries/dinamica/lista_dob.h"
+	"../../../../../../Libraries/funciones_para_genericos.h"
+
+1728114509 c:\users\julia\documents\libraries\dinamica\lista_dob.h
+	<stdlib.h>
+	<string.h>
+
+1728115599 source:c:\users\julia\documents\libraries\dinamica\lista_dob.c
+	"lista_dob.h"
+
+1727506410 source:c:\users\julia\documents\libraries\funciones_para_genericos.c
+	"funciones_para_genericos.h"
+
+1727504730 c:\users\julia\documents\libraries\funciones_para_genericos.h
+	<stdio.h>
+

@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1730078362 source:c:\users\julia\documents\libraries\dinamica\pila.c
+	"pila.h"
+
+1726271235 c:\users\julia\documents\libraries\dinamica\pila.h
+	<stdlib.h>
+	<string.h>
+
+1730083343 source:c:\users\julia\documents\unlam\2024 segundo cuatrimestre\algoritmos y estructuras de datos\yo\proyectos\2.6\main.c
+	<stdio.h>
+	<stdlib.h>
+	"../../../../../../Libraries/dinamica/pila.h"
+

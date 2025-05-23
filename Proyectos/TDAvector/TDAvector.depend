@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1724133664 source:c:\users\julia\documents\unlam\2024 segundo cuatrimestre\algoritmos y estructuras de datos\yo\proyectos\tdavector\main.c
+	<stdio.h>
+	<stdlib.h>
+

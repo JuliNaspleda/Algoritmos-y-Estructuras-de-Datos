@@ -1,0 +1,14 @@
+# depslib dependency file v1.0
+1727858837 source:c:\users\julia\documents\unlam\2024 segundo cuatrimestre\algoritmos y estructuras de datos\yo\proyectos\4.8(cola_circular)\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"../../../../../../Libraries/dinamica/cola_circular.h"
+
+1727858770 c:\users\julia\documents\libraries\dinamica\cola_circular.h
+	<stdlib.h>
+
+1727858662 source:c:\users\julia\documents\libraries\dinamica\cola_circular.c
+	"cola_circular.h"
+	<string.h>
+
